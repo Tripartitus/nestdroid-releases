@@ -3,9 +3,9 @@
 Signed release builds of **NestDroid**, an Android sandbox + encrypted tunnel with a Lumen OS
 desktop shell, an app container, an encrypted vault, a firewall and a strict no-log policy.
 
-**Latest: NestDroid 1.12.9** — [download the APK](nestdroid-1.12.9.apk) ·
-[release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.12.9) ·
-SHA-256 `68aa7e8f7fcd64841b07bfffa5391b7baec3537a667a039a778ea28e59bc4c1b` · 9,852,341 bytes
+**Latest: NestDroid 1.13.5** — [download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.5/nestdroid-1.13.5.apk) ·
+[release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.5) ·
+SHA-256 `5a23234fc0bcbcc751772ad8d8570ac6068f3f84d369c75e2fdf24297d4b14d3` · 9,880,577 bytes
 
 **This repository contains only release binaries and screenshots.** No source code, build scripts
 or mapping files are published here. Every download is a finished, signed APK.
@@ -159,3 +159,7 @@ git clone -b source https://github.com/Tripartitus/nestdroid-releases.git
 
 The build is `./build.sh --offline`; the off-device checks are `./tests/jvm/run.sh`.
 Releases on `main` stay binary-only; every APK is still attached to its `v<version>` release.
+
+---
+
+NestDroid is developed by **Cabelotus**.
