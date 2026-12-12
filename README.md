@@ -157,5 +157,5 @@ The NestDroid source tree is kept on the `source` branch of this repository.
 git clone -b source https://github.com/Tripartitus/nestdroid-releases.git
 ```
 
-The `make`-free build is `./build.sh --offline`; the off-device checks are `./tests/jvm/run.sh`.
+The build is `./build.sh --offline`; the off-device checks are `./tests/jvm/run.sh`.
 Releases on `main` stay binary-only; every APK is still attached to its `v<version>` release.
