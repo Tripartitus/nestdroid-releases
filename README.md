@@ -105,15 +105,16 @@ maximize and close, with the workspace pill on the status strip.
 
 ## Download
 
-**NestDroid 1.12.9** is the current published build: it is both the asset attached to the release
-and the copy committed in this repository, and the two are the same signed APK.
+**NestDroid 1.13.5** is the current published build: it is the APK attached to the v1.13.5
+release. The file is not committed to the root of this repository; the link below downloads the
+release asset.
 
-- **In this repository:** [`nestdroid-1.12.9.apk`](nestdroid-1.12.9.apk)
-- **From Releases:** [`nestdroid-1.12.9.apk`](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.12.9/nestdroid-1.12.9.apk)
-- **Release page:** [NestDroid 1.12.9](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.12.9)
+- **From Releases:** [`nestdroid-1.13.5.apk`](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.5/nestdroid-1.13.5.apk)
+- **Release page:** [NestDroid 1.13.5](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.5)
 
 | Version | APK | SHA-256 | Size |
 | --- | --- | --- | --- |
+| 1.13.5 | `nestdroid-1.13.5.apk` | `5a23234fc0bcbcc751772ad8d8570ac6068f3f84d369c75e2fdf24297d4b14d3` | 9,880,577 bytes |
 | 1.12.9 | `nestdroid-1.12.9.apk` | `68aa7e8f7fcd64841b07bfffa5391b7baec3537a667a039a778ea28e59bc4c1b` | 9,852,341 bytes |
 | 1.12.8 | `nestdroid-1.12.8.apk` | `f50ec25e20c2262c8cb552969c09746f9fd3d148501a4f727cd9c4ecee38c23a` | 9,849,608 bytes |
 | 1.6.89 | `nestdroid-1.6.89.apk` | `2f176e648c053a847d135fb45f6aede58d929791c68103eb04c1159f0d8d5c63` | 9,783,204 bytes |
