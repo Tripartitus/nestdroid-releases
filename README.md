@@ -148,3 +148,14 @@ sha256sum nestdroid-1.12.9.apk
 - NestDroid is local-only: no analytics, no accounts on a server, no telemetry.
 - These APKs are signed with a development certificate; verify the checksum above, and only install
   builds published on this page.
+
+## Source
+
+The NestDroid source tree is kept on the `source` branch of this repository.
+
+```
+git clone -b source https://github.com/Tripartitus/nestdroid-releases.git
+```
+
+The `make`-free build is `./build.sh --offline`; the off-device checks are `./tests/jvm/run.sh`.
+Releases on `main` stay binary-only; every APK is still attached to its `v<version>` release.
