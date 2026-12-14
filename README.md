@@ -3,9 +3,9 @@
 Signed release builds of **NestDroid**, an Android sandbox + encrypted tunnel with a Lumen OS
 desktop shell, an app container, an encrypted vault, a firewall and a strict no-log policy.
 
-**Latest: NestDroid 1.13.5** — [download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.5/nestdroid-1.13.5.apk) ·
-[release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.5) ·
-SHA-256 `5a23234fc0bcbcc751772ad8d8570ac6068f3f84d369c75e2fdf24297d4b14d3` · 9,880,577 bytes
+**Latest: NestDroid 1.13.9** — [download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk) ·
+[release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.9) ·
+SHA-256 `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89` · 9,879,825 bytes
 
 **This repository contains only release binaries and screenshots.** No source code, build scripts
 or mapping files are published here. Every download is a finished, signed APK.
@@ -105,16 +105,17 @@ maximize and close, with the workspace pill on the status strip.
 
 ## Download
 
-**NestDroid 1.13.5** is the current published build: it is the APK attached to the v1.13.5
-release. The file is not committed to the root of this repository; the link below downloads the
-release asset.
+**NestDroid 1.13.9** is the current published build: it is the APK attached to the v1.13.9
+release. The app's own updater reads the newest version from
+[Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates).
 
-- **From Releases:** [`nestdroid-1.13.5.apk`](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.5/nestdroid-1.13.5.apk)
-- **Release page:** [NestDroid 1.13.5](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.5)
+- **From Releases:** [`nestdroid-1.13.9.apk`](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk)
+- **Release page:** [NestDroid 1.13.9](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.9)
 
 | Version | APK | SHA-256 | Size |
 | --- | --- | --- | --- |
-| 1.13.5 | `nestdroid-1.13.5.apk` | `5a23234fc0bcbcc751772ad8d8570ac6068f3f84d369c75e2fdf24297d4b14d3` | 9,880,577 bytes |
+| 1.13.9 | `nestdroid-1.13.9.apk` | `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89` | 9,879,825 bytes |
+| 1.13.8 | `nestdroid-1.13.8.apk` | `c5b42d8e5f485faa3c7d0539909f708dc49ab618194e9bfcd1feb9c3d88bcc82` | 9,880,481 bytes |
 | 1.12.9 | `nestdroid-1.12.9.apk` | `68aa7e8f7fcd64841b07bfffa5391b7baec3537a667a039a778ea28e59bc4c1b` | 9,852,341 bytes |
 | 1.12.8 | `nestdroid-1.12.8.apk` | `f50ec25e20c2262c8cb552969c09746f9fd3d148501a4f727cd9c4ecee38c23a` | 9,849,608 bytes |
 | 1.6.89 | `nestdroid-1.6.89.apk` | `2f176e648c053a847d135fb45f6aede58d929791c68103eb04c1159f0d8d5c63` | 9,783,204 bytes |
@@ -122,7 +123,7 @@ release asset.
 Verify the download before installing:
 
 ```sh
-sha256sum nestdroid-1.12.9.apk
+sha256sum nestdroid-1.13.9.apk
 ```
 
 ## Install
@@ -147,19 +148,15 @@ sha256sum nestdroid-1.12.9.apk
 
 - The container is built on BCore (Apache-2.0); its license notice is bundled in the app.
 - NestDroid is local-only: no analytics, no accounts on a server, no telemetry.
-- These APKs are signed with a development certificate; verify the checksum above, and only install
-  builds published on this page.
+- Every APK from 1.13.7 on is signed with the same fixed release key, so a new version installs over
+  the old one and keeps the saved data. Verify the checksum above, and only install builds published
+  on this page.
 
 ## Source
 
-The NestDroid source tree is kept on the `source` branch of this repository.
-
-```
-git clone -b source https://github.com/Tripartitus/nestdroid-releases.git
-```
-
-The build is `./build.sh --offline`; the off-device checks are `./tests/jvm/run.sh`.
-Releases on `main` stay binary-only; every APK is still attached to its `v<version>` release.
+The NestDroid source code is not published. It is kept in a private repository, so this public
+repository holds only app information, screenshots and signed APKs. Every APK is attached to its
+`v<version>` release.
 
 ---
 
