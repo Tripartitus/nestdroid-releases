@@ -1,91 +1,81 @@
 # NestDroid
 
-NestDroid turns Android into a desktop. It adds a taskbar, windows, a Start menu and a set of built-in apps to the phone. It also gives you a private sandbox, an encrypted vault and an encrypted tunnel.
+NestDroid turns Android into a desktop you can carry. Apps open in movable
+windows that you can drag, resize, minimize and maximize. The desktop has two
+shapes: a horizontal desktop with the taskbar on the right, and a vertical phone
+layout with the dock at the bottom.
 
-**Latest release: 1.14.2** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.2/nestdroid-1.14.2.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.2) · 9,894,813 bytes · SHA-256 `53f038e3ee023546a77152c712e0f8821dd9e4ce4cd41bef07f5ca57b0f46bfe`
+It is also a container. Guest Android runs in a separate profile, Windows
+programs run through Wine, and handheld games run in their own players. Your
+vault, firewall, tunnel and traffic tools are built in, so the same device can
+be a phone and a private workstation.
 
-This repository holds app information, screenshots and signed APKs only. It has no source code.
+NestDroid is made by Cabelotus and is free to use.
 
-## What it does
+## Features
 
-- **Desktop.** A taskbar on the right and app icons on the left. This horizontal layout is the default.
-- **Vertical mode.** Use the phone layout with the taskbar at the bottom. Change it in Settings › Screen.
-- **Windows.** Open more than one app at a time. Move, minimize, maximize and close each window.
-- **Wide layouts.** Notes shows folders and the editor side by side. Calculator shows its history next to the keypad. Clock shows a tab rail.
-- **Built-in apps.** Files, Notes, Calculator, Clock, Media, Browser, Music, Terminal and Minesweeper.
-- **Privacy.** Encrypted vault, firewall, traffic monitor and TLS guard. NestDroid keeps no logs.
-- **Sandbox and container.** Run apps and files in an isolated guest.
-- **Wine and handheld.** Run Windows programs. Play Game Boy and DS games.
-- **Tunnel.** WireGuard and WARP, with host-mediated egress.
-- **Updates.** The in-app updater reads [Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates).
+- **Movable windows.** Drag a window, resize it from the edge, or maximize it. The content re-flows to the new width.
+- **Horizontal and vertical.** Pick a side taskbar on a wide screen, or a bottom dock on a phone.
+- **Guest Android.** Run apps in an isolated guest with its own storage.
+- **Wine.** Run Windows programs on the phone.
+- **Built-in apps.** Notes, Files, Calculator, Clock, Media, Browser, Music, Terminal, Minesweeper and more.
+- **Private by default.** Encrypted vault, ordered firewall, guarded egress and a WireGuard tunnel.
+- **Updates in the app.** Settings › Updates checks the signed release feed and installs the new build.
 
 ## Screenshots
 
-All screenshots are from the 1.14.1 build unless labelled after 1.14.2.
+### Horizontal desktop
 
-| | |
-| --- | --- |
-| ![Lock screen](docs/screenshots/01-lock-screen.png) | ![Desktop, horizontal, dark](docs/screenshots/02-desktop-horizontal-dark.png) |
-| **Lock screen.** Local admin account and one-tap unlock. | **Desktop, horizontal, dark.** Taskbar on the right, icons on the left. |
-| ![Desktop, horizontal, light](docs/screenshots/03-desktop-horizontal-light.png) | ![Desktop, vertical, dark](docs/screenshots/04-desktop-vertical-dark.png) |
-| **Desktop, horizontal, light.** The same layout in the light theme. | **Desktop, vertical, dark.** Phone layout with the taskbar at the bottom. |
-| ![Desktop, vertical, light](docs/screenshots/05-desktop-vertical-light.png) | ![Start menu](docs/screenshots/06-start-menu.png) |
-| **Desktop, vertical, light.** The phone layout in the light theme. | **Start menu.** Pinned apps, recent apps and search. |
-| ![Search](docs/screenshots/07-search.png) | ![Quick ring](docs/screenshots/08-quick-ring.png) |
-| **Search.** Finds apps, settings and actions. | **Quick ring.** Long-press Start for quick actions. |
-| ![Settings](docs/screenshots/09-settings.png) | ![Notes](docs/screenshots/10-notes.png) |
-| **Settings.** Theme, wallpaper, desktop, taskbar and screen. | **Notes.** Folders and the editor side by side. |
-| ![Calculator](docs/screenshots/11-calculator.png) | ![Clock](docs/screenshots/12-clock.png) |
-| **Calculator.** History next to the keypad. | **Clock.** Clock, stopwatch and timer on a left tab rail. |
-| ![Files](docs/screenshots/13-files.png) | ![Security](docs/screenshots/14-security.png) |
-| **Files.** Downloads, files, media and the sandbox in one browser. | **Security.** Firewall, traffic monitor and TLS guard. |
-| ![Vault](docs/screenshots/15-vault.png) | ![Sandbox](docs/screenshots/16-sandbox.png) |
-| **Vault.** Files sealed with the device keystore. | **Sandbox.** Guest status, virtual device and reset controls. |
+![Horizontal desktop with the side taskbar](docs/screenshots/desktop-horizontal-142.png)
 
-![Tunnel](docs/screenshots/17-tunnel.png)
+### Vertical phone layout
 
-**Tunnel.** WireGuard and WARP status, with a custom gateway.
+![Vertical desktop with the bottom dock and clock](docs/screenshots/desktop-vertical-142.png)
 
-## Window resize
+### One window at three widths
 
-A page lays itself out for the window width it has, and it re-lays out while the
-resize handle moves. See [the resize proof](docs/screenshots/resize/README.md)
-for the same six windows at narrow, half and full width.
-
-| | | |
+| Narrow | Half | Full |
 | --- | --- | --- |
-| ![Notes, narrow](docs/screenshots/resize/notes-narrow.png) | ![Notes, half](docs/screenshots/resize/notes-half.png) | ![Notes, full](docs/screenshots/resize/notes-full.png) |
-| **Notes, 174 dp.** List only. | **Notes, 298 dp.** List and editor. | **Notes, 544 dp.** Split. |
-| ![Calculator, narrow](docs/screenshots/resize/calculator-narrow.png) | ![Calculator, half](docs/screenshots/resize/calculator-half.png) | ![Calculator, full](docs/screenshots/resize/calculator-full.png) |
-| **Calculator, 198 dp.** One column. | **Calculator, 462 dp.** History and keypad. | **Calculator, 544 dp.** Split. |
+| ![A window at narrow width](docs/screenshots/window-narrow-142.png) | ![A window at half width](docs/screenshots/window-half-142.png) | ![A window at full width](docs/screenshots/window-full-142.png) |
 
-## Install
+### Built-in apps
 
-1. Download `nestdroid-1.14.1.apk`.
-2. Open the file. Allow installs from this source when Android asks.
-3. Open NestDroid and create the local administrator account. The account stays on the device.
+| Apps | Tunnel |
+| --- | --- |
+| ![Installed apps with a detail pane](docs/screenshots/app-installedapps-142.png) | ![Tunnel identity and routes](docs/screenshots/app-tunnel-142.png) |
 
-NestDroid runs on Android 8.0 and newer.
+## Download
 
-## Latest version
+**Version 1.14.2** (versionCode 11402)
 
-**NestDroid 1.14.1** (versionCode 11401)
+- File: `nestdroid-1.14.2.apk`
+- Size: 9,894,813 bytes
+- SHA-256: `53f038e3ee023546a77152c712e0f8821dd9e4ce4cd41bef07f5ca57b0f46bfe`
+- [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.2/nestdroid-1.14.2.apk)
 
-- **APK:** [nestdroid-1.14.1.apk](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk)
-- **Size:** 9,893,301 bytes
-- **SHA-256:** `06147d61f7403e14b70fcf76fc0b4df1c03435cc0b077130efc5357482baff44`
-- **Release page:** [NestDroid 1.14.1](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1)
+## What's new in 1.14.2
 
-## Signing
+- The side taskbar keeps its proportions on every screen.
+- Windows re-flow while you resize them, so a wide window fills the width and a narrow one keeps one column.
+- Buttons keep a readable label on every accent colour.
+- The portrait dock shows the clock and every app without cutting the last one.
+- Tunnel values stack and line up at narrow widths.
 
-Every APK from 1.13.7 on uses the same fixed release key. A new version installs over an older version and keeps your data.
+## Install and update
 
-Check the SHA-256 before you install.
+Open the APK on the phone and allow installs from this source if Android asks.
 
-## Support
+Every build is signed with the same NestDroid Release key. Version 1.14.2
+installs over 1.14.1 and keeps your data.
 
-If you like NestDroid, you can [buy me a coffee](https://buymeacoffee.com/cabelotus).
+For later updates, open **Settings › Updates** and press **Check for updates**.
+The app reads `latest.json` from
+[Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates),
+compares the version code, and checks the download size and SHA-256 before it
+installs.
 
----
+## Made by Cabelotus
 
-NestDroid is made by **Cabelotus**.
+NestDroid is made by Cabelotus. If it is useful to you, you can buy me a coffee.
+
+[Buy Me a Coffee](https://buymeacoffee.com/cabelotus)
