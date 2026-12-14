@@ -1,163 +1,78 @@
-# NestDroid releases
+# NestDroid
 
-Signed release builds of **NestDroid**, an Android sandbox + encrypted tunnel with a Lumen OS
-desktop shell, an app container, an encrypted vault, a firewall and a strict no-log policy.
+NestDroid turns Android into a desktop. It adds a taskbar, windows, a Start menu and a set of built-in apps to the phone. It also gives you a private sandbox, an encrypted vault and an encrypted tunnel.
 
-**Latest: NestDroid 1.13.9** — [download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk) ·
-[release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.9) ·
-SHA-256 `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89` · 9,879,825 bytes
+**Latest release: 1.14.0** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.0/nestdroid-1.14.0.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.0) · 9,882,061 bytes · SHA-256 `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
 
-**This repository contains only release binaries and screenshots.** No source code, build scripts
-or mapping files are published here. Every download is a finished, signed APK.
+This repository holds app information, screenshots and signed APKs only. It has no source code.
 
-![NestDroid desktop, dark theme](docs/screenshots/02-desktop-dark.png)
+## What it does
 
-## What's inside
-
-- **Lumen OS desktop** — a thumb-first shell: a skylight hero with the clock and telemetry in the
-  viewing area, a scrolling launch deck and floating dock in the thumb zone, a Start bottom sheet
-  with thumb-zone search, a radial long-press quick menu, floating windows and light/dark themes.
-- **Horizon wallpaper** — a procedural retro-futurist dawn (banded sun, perspective grid, star
-  field, scanlines) that follows the accent, with Bloom, Midnight and Aurora presets.
-- **Built-in apps** — Files, Notes, Media, Terminal, Browser, Vault, Calculator, Clock and Minesweeper.
-- **Sandbox and container** — isolated guest engine, virtual APK space, sealed file imports.
-- **Wine and handheld** — Windows-program runtime and Game Boy / DS emulation.
-- **Security** — encrypted vault, firewall, traffic monitor, TLS guard and a strict no-log policy.
-- **WireGuard tunnel** — WARP or imported configs, with host-mediated egress.
+- **Desktop.** A taskbar on the right and app icons on the left. This horizontal layout is the default.
+- **Vertical mode.** Use the phone layout with the taskbar at the bottom. Change it in Settings › Screen.
+- **Windows.** Open more than one app at a time. Move, minimize, maximize and close each window.
+- **Wide layouts.** Notes shows folders and the editor side by side. Calculator shows its history next to the keypad. Clock shows a tab rail.
+- **Built-in apps.** Files, Notes, Calculator, Clock, Media, Browser, Music, Terminal and Minesweeper.
+- **Privacy.** Encrypted vault, firewall, traffic monitor and TLS guard. NestDroid keeps no logs.
+- **Sandbox and container.** Run apps and files in an isolated guest.
+- **Wine and handheld.** Run Windows programs. Play Game Boy and DS games.
+- **Tunnel.** WireGuard and WARP, with host-mediated egress.
+- **Updates.** The in-app updater reads [Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates).
 
 ## Screenshots
 
-All screenshots are 1080 × 1920 captures from an API 28 device, in the dark and light palettes. The
-shell shots — both desktops, Start, its ranked fuzzy search, the radial quick ring and quick
-settings — were re-captured on the 1.12.9 build, where the dock orb, the ring's START node and the
-boot mark all carry the Lumen atom. The app shots are from 1.12.8; those windows are unchanged.
-
-### Desktop and shell
+All screenshots are from the 1.14.0 build.
 
 | | |
 | --- | --- |
-| ![Lock screen](docs/screenshots/01-lock-screen.png) | ![Desktop, dark theme](docs/screenshots/02-desktop-dark.png) |
-| **Lock screen** — local admin account, clock and one-tap unlock. | **Desktop, dark** — skylight hero, launch deck and floating dock. |
+| ![Lock screen](docs/screenshots/01-lock-screen.png) | ![Desktop, horizontal, dark](docs/screenshots/02-desktop-horizontal-dark.png) |
+| **Lock screen.** Local admin account and one-tap unlock. | **Desktop, horizontal, dark.** Taskbar on the right, icons on the left. |
+| ![Desktop, horizontal, light](docs/screenshots/03-desktop-horizontal-light.png) | ![Desktop, vertical, dark](docs/screenshots/04-desktop-vertical-dark.png) |
+| **Desktop, horizontal, light.** The same layout in the light theme. | **Desktop, vertical, dark.** Phone layout with the taskbar at the bottom. |
+| ![Desktop, vertical, light](docs/screenshots/05-desktop-vertical-light.png) | ![Start menu](docs/screenshots/06-start-menu.png) |
+| **Desktop, vertical, light.** The phone layout in the light theme. | **Start menu.** Pinned apps, recent apps and search. |
+| ![Search](docs/screenshots/07-search.png) | ![Quick ring](docs/screenshots/08-quick-ring.png) |
+| **Search.** Finds apps, settings and actions. | **Quick ring.** Long-press Start for quick actions. |
+| ![Settings](docs/screenshots/09-settings.png) | ![Notes](docs/screenshots/10-notes.png) |
+| **Settings.** Theme, wallpaper, desktop, taskbar and screen. | **Notes.** Folders and the editor side by side. |
+| ![Calculator](docs/screenshots/11-calculator.png) | ![Clock](docs/screenshots/12-clock.png) |
+| **Calculator.** History next to the keypad. | **Clock.** Clock, stopwatch and timer on a left tab rail. |
+| ![Files](docs/screenshots/13-files.png) | ![Security](docs/screenshots/14-security.png) |
+| **Files.** Downloads, files, media and the sandbox in one browser. | **Security.** Firewall, traffic monitor and TLS guard. |
+| ![Vault](docs/screenshots/15-vault.png) | ![Sandbox](docs/screenshots/16-sandbox.png) |
+| **Vault.** Files sealed with the device keystore. | **Sandbox.** Guest status, virtual device and reset controls. |
 
-| | |
-| --- | --- |
-| ![Start menu](docs/screenshots/03-start-menu.png) | ![Search](docs/screenshots/21-search.png) |
-| **Start menu** — a bottom sheet: pinned grid, recents, search in the thumb zone. | **Search** — apps stay visible under an Apps header, above settings and actions. |
+![Tunnel](docs/screenshots/17-tunnel.png)
 
-| | |
-| --- | --- |
-| ![Quick ring](docs/screenshots/22-quick-ring.png) | ![Settings](docs/screenshots/04-settings-dark.png) |
-| **Lumen Ring** — long-press the wallpaper or Start for five radial targets. | **Settings** — appearance, wallpaper, desktop and dock. |
-
-Light theme keeps the same layout over a pale dawn:
-
-| | |
-| --- | --- |
-| ![Desktop, light theme](docs/screenshots/10-desktop-light.png) | ![Start menu, light theme](docs/screenshots/20-start-menu-light.png) |
-| **Desktop, light** — the Horizon wallpaper follows the accent. | **Start menu, light** — the same sheet in light mode. |
-
-![Settings, light theme](docs/screenshots/11-settings-light.png)
-
-The animated rainbow accent can cycle the interface, the wallpaper, or both. Chrome surfaces read
-the hue at draw time, so the dock, launch boards, hero chips, quick tiles and window frames move
-together:
-
-| | |
-| --- | --- |
-| ![Rainbow accent](docs/screenshots/24-rainbow.png) | ![Quick settings](docs/screenshots/25-quick-settings.png) |
-| **Rainbow accent** — the shell and the wallpaper follow one wheel. | **Quick settings** — on tiles carry the live accent; off tiles stay neutral. |
-
-### Built-in apps
-
-Windows use the glass caption bar: app mark, name and runtime, then full screen, minimize,
-maximize and close, with the workspace pill on the status strip.
-
-| | |
-| --- | --- |
-| ![Browser](docs/screenshots/05-browser.png) | ![Notes](docs/screenshots/06-notes.png) |
-| **Browser** — secure address pill, content blocker and offline start page. | **Notes** — sealed editor; notes are encrypted before they touch disk. |
-| ![Calculator](docs/screenshots/07-calculator.png) | ![Files](docs/screenshots/13-files.png) |
-| **Calculator** — themed keypad, history and tap-to-copy results. | **Files** — sealed downloads and vault objects in one browser. |
-
-### Security and storage
-
-| | |
-| --- | --- |
-| ![Security](docs/screenshots/09-security.png) | ![Vault](docs/screenshots/12-vault.png) |
-| **Security** — firewall, TLS guard, traffic ledger and surveillance tools. | **Vault** — AES-256-GCM objects sealed by the device keystore. |
-| ![Clock](docs/screenshots/08-clock.png) | ![Container](docs/screenshots/15-container.png) |
-| **Clock** — clock, stopwatch and countdown timer. | **Container** — virtual package space and encrypted file imports. |
-
-### Sandbox, Wine and handheld
-
-| | |
-| --- | --- |
-| ![Terminal](docs/screenshots/14-terminal.png) | ![Sandbox](docs/screenshots/16-sandbox.png) |
-| **Terminal** — Linux-style console inside the isolated guest. | **Sandbox** — engine status, virtual device and reset controls. |
-| ![Wine](docs/screenshots/17-wine.png) | ![Handheld](docs/screenshots/18-handheld.png) |
-| **Wine** — Windows runtime channel, graphics and controller diagnostics. | **Handheld** — Game Boy / DS emulator with on-screen controls. |
-
-### Network
-
-![Tunnel](docs/screenshots/19-tunnel.png)
-
-**Tunnel** — WireGuard / WARP status and custom gateway.
-
-## Download
-
-**NestDroid 1.13.9** is the current published build: it is the APK attached to the v1.13.9
-release. The app's own updater reads the newest version from
-[Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates).
-
-- **From Releases:** [`nestdroid-1.13.9.apk`](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk)
-- **Release page:** [NestDroid 1.13.9](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.13.9)
-
-| Version | APK | SHA-256 | Size |
-| --- | --- | --- | --- |
-| 1.13.9 | `nestdroid-1.13.9.apk` | `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89` | 9,879,825 bytes |
-| 1.13.8 | `nestdroid-1.13.8.apk` | `c5b42d8e5f485faa3c7d0539909f708dc49ab618194e9bfcd1feb9c3d88bcc82` | 9,880,481 bytes |
-| 1.12.9 | `nestdroid-1.12.9.apk` | `68aa7e8f7fcd64841b07bfffa5391b7baec3537a667a039a778ea28e59bc4c1b` | 9,852,341 bytes |
-| 1.12.8 | `nestdroid-1.12.8.apk` | `f50ec25e20c2262c8cb552969c09746f9fd3d148501a4f727cd9c4ecee38c23a` | 9,849,608 bytes |
-| 1.6.89 | `nestdroid-1.6.89.apk` | `2f176e648c053a847d135fb45f6aede58d929791c68103eb04c1159f0d8d5c63` | 9,783,204 bytes |
-
-Verify the download before installing:
-
-```sh
-sha256sum nestdroid-1.13.9.apk
-```
+**Tunnel.** WireGuard and WARP status, with a custom gateway.
 
 ## Install
 
-1. Allow installs from this source on the device (Android will offer it the first time).
-2. Open the APK and confirm the install. NestDroid targets API 28 and runs on Android 8.0 and newer.
-3. On first launch, create the local administrator account. It stays on the device; nothing is
-   registered online.
+1. Download `nestdroid-1.14.0.apk`.
+2. Open the file. Allow installs from this source when Android asks.
+3. Open NestDroid and create the local administrator account. The account stays on the device.
 
-## What the release build is
+NestDroid runs on Android 8.0 and newer.
 
-- **Signed release variant:** R8-obfuscated app classes, shrunk resources, `android:debuggable="false"`
-  in the merged manifest. Debug builds are never uploaded.
-- **No logging:** log call sites are stripped at build time and a compile-time switch pins the no-log
-  policy to strict, whatever the Settings toggle says. The diagnostics export is disabled in this build.
-- **Persistent sessions:** browser cookies (site logins), encrypted downloads, imported Wine programs
-  and handheld battery saves survive restarts, locking and shutdown.
-- **A real reset:** Sandbox → RESET erases the account, vault, cookies, preferences, caches and the
-  guest snapshot, then closes the app — the next launch is a fresh install.
+## Latest version
 
-## Notes
+**NestDroid 1.14.0** (versionCode 11400)
 
-- The container is built on BCore (Apache-2.0); its license notice is bundled in the app.
-- NestDroid is local-only: no analytics, no accounts on a server, no telemetry.
-- Every APK from 1.13.7 on is signed with the same fixed release key, so a new version installs over
-  the old one and keeps the saved data. Verify the checksum above, and only install builds published
-  on this page.
+- **APK:** [nestdroid-1.14.0.apk](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.0/nestdroid-1.14.0.apk)
+- **Size:** 9,882,061 bytes
+- **SHA-256:** `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
+- **Release page:** [NestDroid 1.14.0](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.0)
 
-## Source
+## Signing
 
-The NestDroid source code is not published. It is kept in a private repository, so this public
-repository holds only app information, screenshots and signed APKs. Every APK is attached to its
-`v<version>` release.
+Every APK from 1.13.7 on uses the same fixed release key. A new version installs over an older version and keeps your data.
+
+Check the SHA-256 before you install.
+
+## Support
+
+If you like NestDroid, you can [buy me a coffee](https://buymeacoffee.com/cabelotus).
 
 ---
 
-NestDroid is developed by **Cabelotus**.
+NestDroid is made by **Cabelotus**.
