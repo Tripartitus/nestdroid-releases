@@ -2,7 +2,7 @@
 
 NestDroid turns Android into a desktop. It adds a taskbar, windows, a Start menu and a set of built-in apps to the phone. It also gives you a private sandbox, an encrypted vault and an encrypted tunnel.
 
-**Latest release: 1.14.0** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.0/nestdroid-1.14.0.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.0) · 9,882,061 bytes · SHA-256 `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
+**Latest release: 1.14.1** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1) · 9,892,965 bytes · SHA-256 `732932a20dd5bdddb5767cd7f747b91d14219c36272c2e1d93974493590f5271`
 
 This repository holds app information, screenshots and signed APKs only. It has no source code.
 
@@ -21,7 +21,7 @@ This repository holds app information, screenshots and signed APKs only. It has 
 
 ## Screenshots
 
-All screenshots are from the 1.14.0 build.
+All screenshots are from the 1.14.1 build.
 
 | | |
 | --- | --- |
@@ -46,9 +46,22 @@ All screenshots are from the 1.14.0 build.
 
 **Tunnel.** WireGuard and WARP status, with a custom gateway.
 
+## Window resize
+
+A page lays itself out for the window width it has, and it re-lays out while the
+resize handle moves. See [the resize proof](docs/screenshots/resize/README.md)
+for the same six windows at narrow, half and full width.
+
+| | | |
+| --- | --- | --- |
+| ![Notes, narrow](docs/screenshots/resize/notes-narrow.png) | ![Notes, half](docs/screenshots/resize/notes-half.png) | ![Notes, full](docs/screenshots/resize/notes-full.png) |
+| **Notes, 174 dp.** List only. | **Notes, 298 dp.** List and editor. | **Notes, 544 dp.** Split. |
+| ![Calculator, narrow](docs/screenshots/resize/calculator-narrow.png) | ![Calculator, half](docs/screenshots/resize/calculator-half.png) | ![Calculator, full](docs/screenshots/resize/calculator-full.png) |
+| **Calculator, 198 dp.** One column. | **Calculator, 462 dp.** History and keypad. | **Calculator, 544 dp.** Split. |
+
 ## Install
 
-1. Download `nestdroid-1.14.0.apk`.
+1. Download `nestdroid-1.14.1.apk`.
 2. Open the file. Allow installs from this source when Android asks.
 3. Open NestDroid and create the local administrator account. The account stays on the device.
 
@@ -56,12 +69,12 @@ NestDroid runs on Android 8.0 and newer.
 
 ## Latest version
 
-**NestDroid 1.14.0** (versionCode 11400)
+**NestDroid 1.14.1** (versionCode 11401)
 
-- **APK:** [nestdroid-1.14.0.apk](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.0/nestdroid-1.14.0.apk)
-- **Size:** 9,882,061 bytes
-- **SHA-256:** `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
-- **Release page:** [NestDroid 1.14.0](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.0)
+- **APK:** [nestdroid-1.14.1.apk](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk)
+- **Size:** 9,892,965 bytes
+- **SHA-256:** `732932a20dd5bdddb5767cd7f747b91d14219c36272c2e1d93974493590f5271`
+- **Release page:** [NestDroid 1.14.1](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1)
 
 ## Signing
 
