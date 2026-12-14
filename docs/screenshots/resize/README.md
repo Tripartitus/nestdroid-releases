@@ -27,5 +27,27 @@ and `desktop-vertical-after.png` are 1.14.1.
 | Files | 180 dp, list only | 420 dp, list and preview | 544 dp, split |
 | Music | 295 dp, player only | 420 dp, player and library | 544 dp, split |
 | Settings | 340 dp, tabs on top | 340 dp, tabs and panel | 544 dp, list and panel |
+| Wine | 190 dp, one card | 300 dp, one card | 544 dp, two cards |
+| Container (guest Android) | 190 dp, one card | 285 dp, one card | 544 dp, two cards |
+| Minecraft | 190 dp, one column | 280 dp, one column | 544 dp, two columns |
+| Trinity | 190 dp, one card | 285 dp, two cards | 544 dp, three cards |
+| Security | 190 dp, tab row | 300 dp, tab row | 544 dp, rail and cards |
+| Vault | 190 dp, one card | 300 dp, one card | 544 dp, one card |
+| Sandbox | 190 dp, short table rows | 300 dp, short table rows | 544 dp, two cards, full table |
+| Tunnel | 190 dp, one card | 300 dp, one card | 544 dp, two cards |
+| Installed Apps | 190 dp, list only | 300 dp, list only | 544 dp, list and detail |
 
 Each window re-lays out during the drag, not only after it ends.
+
+## Fixes from this pass
+
+- Card columns now need two or three minimum-width cards before they split.
+  A 300 dp page used to hold two 144 dp cards; it now stays one column.
+- A single-card page (Vault) no longer sits in a card flow that leaves half the
+  frame empty; the card keeps the full page width.
+- A window page is remeasured on every frame change, so cards fill a maximized
+  frame instead of keeping the width of the previous size.
+- Window captions below 260 dp hide the fullscreen and minimize controls, and
+  below that the runtime subtitle, so the app name is never cut.
+- The Sandbox table switches to short label/value lines below 480 dp instead of
+  wrapping its value column at the left margin.

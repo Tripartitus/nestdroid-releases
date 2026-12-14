@@ -2,7 +2,7 @@
 
 NestDroid turns Android into a desktop. It adds a taskbar, windows, a Start menu and a set of built-in apps to the phone. It also gives you a private sandbox, an encrypted vault and an encrypted tunnel.
 
-**Latest release: 1.14.1** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1) · 9,892,965 bytes · SHA-256 `732932a20dd5bdddb5767cd7f747b91d14219c36272c2e1d93974493590f5271`
+**Latest release: 1.14.1** — [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk) · [Release notes](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1) · 9,893,301 bytes · SHA-256 `06147d61f7403e14b70fcf76fc0b4df1c03435cc0b077130efc5357482baff44`
 
 This repository holds app information, screenshots and signed APKs only. It has no source code.
 
@@ -72,8 +72,8 @@ NestDroid runs on Android 8.0 and newer.
 **NestDroid 1.14.1** (versionCode 11401)
 
 - **APK:** [nestdroid-1.14.1.apk](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.1/nestdroid-1.14.1.apk)
-- **Size:** 9,892,965 bytes
-- **SHA-256:** `732932a20dd5bdddb5767cd7f747b91d14219c36272c2e1d93974493590f5271`
+- **Size:** 9,893,301 bytes
+- **SHA-256:** `06147d61f7403e14b70fcf76fc0b4df1c03435cc0b077130efc5357482baff44`
 - **Release page:** [NestDroid 1.14.1](https://github.com/Tripartitus/nestdroid-releases/releases/tag/v1.14.1)
 
 ## Signing
