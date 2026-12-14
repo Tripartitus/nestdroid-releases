@@ -46,27 +46,24 @@ NestDroid is made by Cabelotus and is free to use.
 
 ## Download
 
-**Version 1.14.2** (versionCode 11402)
+**Version 1.14.3** (versionCode 11403)
 
-- File: `nestdroid-1.14.2.apk`
-- Size: 9,894,813 bytes
-- SHA-256: `53f038e3ee023546a77152c712e0f8821dd9e4ce4cd41bef07f5ca57b0f46bfe`
-- [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.2/nestdroid-1.14.2.apk)
+- File: `nestdroid-1.14.3.apk`
+- Size: 9,898,749 bytes
+- SHA-256: `4c8675b64d193611a855dfc9c28d8e78f171e36753fdfdfab93de1cca285faea`
+- [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk)
 
-## What's new in 1.14.2
+## What's new in 1.14.3
 
-- The side taskbar keeps its proportions on every screen.
-- Windows re-flow while you resize them, so a wide window fills the width and a narrow one keeps one column.
-- Buttons keep a readable label on every accent colour.
-- The portrait dock shows the clock and every app without cutting the last one.
-- Tunnel values stack and line up at narrow widths.
+- Downloads from guest Android and Wine apps stay inside NestDroid and appear in Files under their own folder, not in the phone's Download folder.
+- A finished download is sealed on the same shelf as NestDroid browser downloads.
 
 ## Install and update
 
 Open the APK on the phone and allow installs from this source if Android asks.
 
-Every build is signed with the same NestDroid Release key. Version 1.14.2
-installs over 1.14.1 and keeps your data.
+Every build is signed with the same NestDroid Release key. Version 1.14.3
+installs over 1.14.2 and keeps your data.
 
 For later updates, open **Settings › Updates** and press **Check for updates**.
 The app reads `latest.json` from
