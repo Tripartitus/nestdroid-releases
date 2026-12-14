@@ -2,25 +2,24 @@
 
 NestDroid turns Android into a desktop you can carry. Apps open in movable
 windows that you can drag, resize, minimize and maximize. The desktop has two
-shapes: a horizontal desktop with the taskbar on the right, and a vertical phone
-layout with the dock at the bottom.
+shapes: a wide desktop with the taskbar on the side, and a phone layout with the
+dock at the bottom.
 
-It is also a container. Guest Android runs in a separate profile, Windows
-programs run through Wine, and handheld games run in their own players. Your
-vault, firewall, tunnel and traffic tools are built in, so the same device can
-be a phone and a private workstation.
+It also runs a second set of Android apps in their own isolated space, and
+Windows programs through Wine. A sealed vault, a firewall and a private tunnel
+are built in, so one device can be a phone and a private workstation.
 
 NestDroid is made by Cabelotus and is free to use.
 
 ## Features
 
-- **Movable windows.** Drag a window, resize it from the edge, or maximize it. The content re-flows to the new width.
-- **Horizontal and vertical.** Pick a side taskbar on a wide screen, or a bottom dock on a phone.
-- **Guest Android.** Run apps in an isolated guest with its own storage.
-- **Wine.** Run Windows programs on the phone.
-- **Built-in apps.** Notes, Files, Calculator, Clock, Media, Browser, Music, Terminal, Minesweeper and more.
-- **Private by default.** Encrypted vault, ordered firewall, guarded egress and a WireGuard tunnel.
-- **Updates in the app.** Settings › Updates checks the signed release feed and installs the new build.
+- **Movable windows.** Drag a window, resize it from the edge, or maximize it. The content fits the new size.
+- **Two desktop shapes.** Pick a side taskbar on a wide screen, or a bottom dock on a phone.
+- **Guest Android apps.** Run apps in their own isolated space with their own storage.
+- **Wine programs.** Run Windows programs on the phone.
+- **Built-in apps.** Files, Notes, Calculator, Clock, Media, Browser, Music, Terminal and more.
+- **Private by default.** A sealed vault, a firewall and a private tunnel.
+- **Updates in the app.** Settings › Updates checks for a new build and installs it.
 
 ## Screenshots
 
@@ -44,6 +43,12 @@ NestDroid is made by Cabelotus and is free to use.
 | --- | --- |
 | ![Installed apps with a detail pane](docs/screenshots/app-installedapps-142.png) | ![Tunnel identity and routes](docs/screenshots/app-tunnel-142.png) |
 
+### Private tools
+
+| Vault | Settings |
+| --- | --- |
+| ![Sealed vault](docs/screenshots/15-vault.png) | ![Settings](docs/screenshots/09-settings.png) |
+
 ## Download
 
 **Version 1.14.3** (versionCode 11403)
@@ -53,23 +58,18 @@ NestDroid is made by Cabelotus and is free to use.
 - SHA-256: `4c8675b64d193611a855dfc9c28d8e78f171e36753fdfdfab93de1cca285faea`
 - [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk)
 
-## What's new in 1.14.3
+## Requirements
 
-- Downloads from guest Android and Wine apps stay inside NestDroid and appear in Files under their own folder, not in the phone's Download folder.
-- A finished download is sealed on the same shelf as NestDroid browser downloads.
+- Android 8.0 or newer.
 
 ## Install and update
 
 Open the APK on the phone and allow installs from this source if Android asks.
 
-Every build is signed with the same NestDroid Release key. Version 1.14.3
-installs over 1.14.2 and keeps your data.
+Every build installs over the old version and keeps your data.
 
 For later updates, open **Settings › Updates** and press **Check for updates**.
-The app reads `latest.json` from
-[Tripartitus/nestdroid-updates](https://github.com/Tripartitus/nestdroid-updates),
-compares the version code, and checks the download size and SHA-256 before it
-installs.
+NestDroid checks the new build and installs it.
 
 ## Made by Cabelotus
 
