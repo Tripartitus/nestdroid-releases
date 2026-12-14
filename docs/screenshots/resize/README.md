@@ -1,4 +1,24 @@
-# Window resize proof (1.14.1)
+# Window resize proof (1.14.2)
+
+## 1.14.2 fixes, before and after
+
+| Fix | Before | After |
+| --- | --- | --- |
+| Installed Apps OPEN button: white text on a light accent fill read as an empty bar, half past the fold | `before-installedapps-open.png` | `after-installedapps-open.png` |
+| Portrait dock: the last app was cut at the right end | `before-portrait-dock.png` | `after-portrait-dock.png` |
+| Tunnel at 190 dp: values wrapped to the left edge of the card | `before-tunnel-narrow.png` | `after-tunnel-narrow.png` |
+
+Measured after the fix:
+
+- **OPEN button.** The fill is the accent darkened only when neither label
+  colour reaches 4.5:1; the label is chosen from that exact fill. The two
+  actions are pinned at the foot of the detail card and no longer cross the
+  window fold.
+- **Portrait dock.** 360 dp: Start 44 dp, six 25 dp app cells, 34 dp tray
+  cells, clock on one line. Every app is whole and the clock is visible.
+- **Tunnel.** Below 340 dp each label sits on its own line and every value line
+  is indented two spaces and wrapped at 24 characters; the longest IPv6 value
+  stays inside the card.
 
 Captured on an Android 11 emulator at 1280 × 720 (320 dpi, app area 1184 × 720,
 592 × 360 dp). Each window was opened, dragged by its right edge to a narrow and
