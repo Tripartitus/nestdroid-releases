@@ -56,7 +56,7 @@ NestDroid is made by Cabelotus and is free to use.
 - File: `nestdroid-1.14.3.apk`
 - Size: 9,898,749 bytes
 - SHA-256: `4c8675b64d193611a855dfc9c28d8e78f171e36753fdfdfab93de1cca285faea`
-- [Download the APK](https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk)
+- [Download the APK](https://github.com/cabelotus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk)
 
 ## Requirements
 
